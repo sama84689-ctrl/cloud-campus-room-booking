@@ -1,2 +1,9 @@
-# cloud-campus-room-booking
-Advanced Information Systems team project exploring online study room and equipment booking.
+# Cloud Campus Room Booking
+
+## Problem
+Students may need a quiet study room or shared equipment, but requests can be scattered across messages and spreadsheets. This makes availability difficult to check and can lead to overlapping requests.
+
+## Expected benefits
+- Fewer overlapping requests through shared availability.
+- Less time spent coordinating bookings by message.
+- Clearer request status for students and staff.
