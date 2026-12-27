@@ -1,6 +1,4 @@
-# Booking idea draft
-
-Use this draft to discuss Issue #2 and add the agreed wording to README.md in the second student’s PR.
+# Booking idea
 
 ## Proposed idea
 - Provide a shared online page listing study rooms and available equipment.
@@ -10,6 +8,3 @@ Use this draft to discuss Issue #2 and add the agreed wording to README.md in th
 
 ## Target users
 Students requesting rooms or equipment and campus staff managing bookings.
-
-## Submission reminder
-After both PRs are reviewed and merged, write a 5–6 line team reflection covering what you learned, the easiest step and the most challenging step. Record only the work and reviews that actually happened.
